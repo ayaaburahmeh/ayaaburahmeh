@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**ayaaburahmeh/ayaaburahmeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Aya!
 
-Here are some ideas to get you started:
+I'm interested in Data Science, Artificial Intelligence, and Data Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring data, understanding how intelligent systems work,
+and building practical solutions to real-world problems.
+
+### Areas of Interest
+
+- Machine Learning & Deep Learning
+- Natural Language Processing
+- Computer Vision
+- Generative AI
+- Data Engineering & Big Data
+
+### Technologies & Tools
+
+- **Languages:** Python, SQL, C++
+- **AI & ML:** Scikit-learn, PyTorch, TensorFlow, OpenCV
+- **Data:** Pandas, NumPy, Hadoop, Spark
+- **Databases:** MySQL, SQLite
+- **Tools:** Git, GitHub, Linux
